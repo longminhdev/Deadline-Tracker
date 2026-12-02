@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:03:29.688Z",
+  "updated_at": "2026-12-02T02:31:34.638Z",
   "items": [
     {
       "id": "citd_29483@elearning.citd.edu.vn",
@@ -20,6 +20,28 @@
       "instructor": "Lê Huỳnh Mỹ Vân",
       "title": "Bài tập chương 3 tới hạn",
       "due_at": "2026-11-28T16:59:00.000Z",
+      "submitted_at": null,
+      "url": "https://elearning.citd.edu.vn/my/"
+    },
+    {
+      "id": "citd_29591@elearning.citd.edu.vn",
+      "source": "CITD",
+      "group": "IT003.G12.LT.CNTT",
+      "course_name": "Cấu trúc dữ liệu và giải thuật",
+      "instructor": "Phạm Thế Sơn",
+      "title": "Buổi 5 - Bài tập tuần - Học tối Thứ 3 ngày 01/12/2026 (Liên kết đôi QLSV) tới hạn",
+      "due_at": "2026-12-07T13:00:00.000Z",
+      "submitted_at": null,
+      "url": "https://elearning.citd.edu.vn/my/"
+    },
+    {
+      "id": "citd_29588@elearning.citd.edu.vn",
+      "source": "CITD",
+      "group": "IT003.G12.LT.CNTT",
+      "course_name": "Cấu trúc dữ liệu và giải thuật",
+      "instructor": "Phạm Thế Sơn",
+      "title": "Buổi 5 - Code - Học tối Thứ 3 ngày 01/12/2026 tới hạn",
+      "due_at": "2026-12-07T14:00:00.000Z",
       "submitted_at": null,
       "url": "https://elearning.citd.edu.vn/my/"
     }
