@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:04:48.712Z",
+  "updated_at": "2026-12-03T15:30:03.627Z",
   "items": [
     {
       "id": "citd_29318@elearning.citd.edu.vn",
@@ -20,6 +20,17 @@
       "instructor": "Nguyễn Văn Hợi",
       "title": "điểm danh buổi 6 tới hạn",
       "due_at": "2026-12-02T14:00:00.000Z",
+      "submitted_at": null,
+      "url": "https://elearning.citd.edu.vn/my/"
+    },
+    {
+      "id": "citd_29636@elearning.citd.edu.vn",
+      "source": "CITD",
+      "group": "MA005.G12.LT.CNTT",
+      "course_name": "Xác suất thống kê",
+      "instructor": "Lê Huỳnh Mỹ Vân",
+      "title": "Kiểm tra Giữa kỳ tới hạn",
+      "due_at": "2026-12-03T15:05:00.000Z",
       "submitted_at": null,
       "url": "https://elearning.citd.edu.vn/my/"
     },
