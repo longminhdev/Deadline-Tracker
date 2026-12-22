@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-20T15:30:02.748Z",
+  "updated_at": "2026-12-22T02:17:22.189Z",
   "items": [
-    {
-      "id": "citd_29936@elearning.citd.edu.vn",
-      "source": "CITD",
-      "group": "MA004.G12.LT.CNTT",
-      "course_name": "Cấu trúc rời rạc",
-      "instructor": "Nguyễn Văn Hợi",
-      "title": "điểm danh 8 tới hạn",
-      "due_at": "2026-12-16T14:10:00.000Z",
-      "submitted_at": null,
-      "url": "https://elearning.citd.edu.vn/my/"
-    },
     {
       "id": "citd_29795@elearning.citd.edu.vn",
       "source": "CITD",
