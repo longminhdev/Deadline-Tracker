@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:17:22.189Z",
+  "updated_at": "2026-12-23T02:20:11.698Z",
   "items": [
     {
       "id": "citd_29795@elearning.citd.edu.vn",
@@ -64,6 +64,28 @@
       "instructor": "Tô Nguyễn Nhật Quang",
       "title": "Bài thực hành 5 (deadline: 18g30p ngày 25.12.2026) tới hạn",
       "due_at": "2026-12-25T11:30:00.000Z",
+      "submitted_at": null,
+      "url": "https://elearning.citd.edu.vn/my/"
+    },
+    {
+      "id": "citd_30077@elearning.citd.edu.vn",
+      "source": "CITD",
+      "group": "IT003.G12.LT.CNTT",
+      "course_name": "Cấu trúc dữ liệu và giải thuật",
+      "instructor": "Phạm Thế Sơn",
+      "title": "Buổi 8 - Bài tập tuần - Học tối Thứ 3 ngày 22/12/2026 (Bài tập Hashtable_v4) tới hạn",
+      "due_at": "2026-12-28T13:00:00.000Z",
+      "submitted_at": null,
+      "url": "https://elearning.citd.edu.vn/my/"
+    },
+    {
+      "id": "citd_30074@elearning.citd.edu.vn",
+      "source": "CITD",
+      "group": "IT003.G12.LT.CNTT",
+      "course_name": "Cấu trúc dữ liệu và giải thuật",
+      "instructor": "Phạm Thế Sơn",
+      "title": "Buổi 8 - Code - Học tối Thứ 3 ngày 22/12/2026 tới hạn",
+      "due_at": "2026-12-28T14:00:00.000Z",
       "submitted_at": null,
       "url": "https://elearning.citd.edu.vn/my/"
     },
