@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-23T02:20:11.698Z",
+  "updated_at": "2026-12-24T00:20:00.371Z",
   "items": [
-    {
-      "id": "citd_29795@elearning.citd.edu.vn",
-      "source": "CITD",
-      "group": "IE105.G12.LT.CNTT",
-      "course_name": "Nhập môn bảo đảm và an ninh thông tin",
-      "instructor": "Tô Nguyễn Nhật Quang",
-      "title": "Bài thực hành 4 (deadline: 18g30p ngày 18.12.2026) tới hạn",
-      "due_at": "2026-12-18T11:30:00.000Z",
-      "submitted_at": null,
-      "url": "https://elearning.citd.edu.vn/my/"
-    },
-    {
-      "id": "citd_29978@elearning.citd.edu.vn",
-      "source": "CITD",
-      "group": "IE105.G12.LT.CNTT",
-      "course_name": "Nhập môn bảo đảm và an ninh thông tin",
-      "instructor": "Tô Nguyễn Nhật Quang",
-      "title": "Bài tập buổi học 18.12.2026 tới hạn",
-      "due_at": "2026-12-18T15:00:00.000Z",
-      "submitted_at": null,
-      "url": "https://elearning.citd.edu.vn/my/"
-    },
     {
       "id": "citd_29921@elearning.citd.edu.vn",
       "source": "CITD",
