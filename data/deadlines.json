@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-28T15:30:06.870Z",
+  "updated_at": "2026-12-30T01:13:08.285Z",
   "items": [
-    {
-      "id": "citd_29903@elearning.citd.edu.vn",
-      "source": "CITD",
-      "group": "MA005.G12.LT.CNTT",
-      "course_name": "Xác suất thống kê",
-      "instructor": "Lê Huỳnh Mỹ Vân",
-      "title": "Bài tập Ước lượng tới hạn",
-      "due_at": "2026-12-24T16:59:00.000Z",
-      "submitted_at": null,
-      "url": "https://elearning.citd.edu.vn/my/"
-    },
     {
       "id": "citd_29975@elearning.citd.edu.vn",
       "source": "CITD",
@@ -75,6 +64,28 @@
       "instructor": "Lê Huỳnh Mỹ Vân",
       "title": "Bài tập Kiểm định + Hồi quy và tương quan tới hạn",
       "due_at": "2026-12-31T16:59:00.000Z",
+      "submitted_at": null,
+      "url": "https://elearning.citd.edu.vn/my/"
+    },
+    {
+      "id": "citd_30182@elearning.citd.edu.vn",
+      "source": "CITD",
+      "group": "IT003.G12.LT.CNTT",
+      "course_name": "Cấu trúc dữ liệu và giải thuật",
+      "instructor": "Phạm Thế Sơn",
+      "title": "Buổi 9 - Bài tập tuần - Học tối Thứ 3 ngày 29/12/2026 (Bài tập Tree: về node lá, node có 1, 2 nhánh) tới hạn",
+      "due_at": "2027-01-04T13:00:00.000Z",
+      "submitted_at": null,
+      "url": "https://elearning.citd.edu.vn/my/"
+    },
+    {
+      "id": "citd_30179@elearning.citd.edu.vn",
+      "source": "CITD",
+      "group": "IT003.G12.LT.CNTT",
+      "course_name": "Cấu trúc dữ liệu và giải thuật",
+      "instructor": "Phạm Thế Sơn",
+      "title": "Buổi 9 - Code - Học tối Thứ 3 ngày 29/12/2026 tới hạn",
+      "due_at": "2027-01-04T14:00:00.000Z",
       "submitted_at": null,
       "url": "https://elearning.citd.edu.vn/my/"
     }
